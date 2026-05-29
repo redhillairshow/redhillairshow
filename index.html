@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Redhill Airshow | The Vintage Charm of Surrey’s Grassroots Aviation Festival</title>
+    <meta name="description" content="Redhill Airshow: a hidden gem in Surrey’s aviation calendar. Vintage aircraft, Tiger Moths, unique Robinson Redwing II, aerojumble and garden-party atmosphere.">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+            background: #f2efe7;
+            color: #1e2b26;
+            line-height: 1.5;
+            padding: 2rem 1rem;
+        }
+
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            background: #ffffff;
+            border-radius: 2rem;
+            box-shadow: 0 30px 45px -12px rgba(0, 0, 0, 0.12);
+            overflow: hidden;
+        }
+
+        .hero {
+            background: linear-gradient(105deg, #2f5438 0%, #6f4f2e 100%);
+            padding: 3rem 2.5rem;
+            color: white;
+            position: relative;
+        }
+
+        .hero h1 {
+            font-size: 2.6rem;
+            font-weight: 800;
+            letter-spacing: -0.01em;
+            margin-bottom: 1rem;
+            line-height: 1.2;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            opacity: 0.92;
+            max-width: 75%;
+            font-weight: 400;
+        }
+
+        .content {
+            padding: 2.5rem;
+        }
+
+        .keyword-spotlight {
+            background: #fff3e0;
+            border-left: 6px solid #c57f1e;
+            padding: 1rem 1.8rem;
+            border-radius: 1rem;
+            margin-bottom: 2rem;
+            font-weight: 500;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.03);
+        }
+
+        .keyword-spotlight a {
+            color: #2f5438;
+            font-weight: 700;
+            text-decoration: none;
+            border-bottom: 2px solid #c57f1e;
+            transition: 0.2s;
+        }
+
+        .keyword-spotlight a:hover {
+            color: #1f3a26;
+            border-bottom-color: #2f5438;
+        }
+
+        h2 {
+            font-size: 1.9rem;
+            margin: 2rem 0 1rem 0;
+            color: #2f5438;
+            font-weight: 700;
+            border-left: 5px solid #c57f1e;
+            padding-left: 1rem;
+        }
+
+        h3 {
+            font-size: 1.4rem;
+            margin: 1.6rem 0 0.8rem 0;
+            color: #5a3a1f;
+            font-weight: 600;
+        }
+
+        p {
+            font-size: 1.06rem;
+            margin-bottom: 1.25rem;
+            color: #2c3a32;
+            line-height: 1.65;
+        }
+
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+            gap: 1.8rem;
+            margin: 2rem 0;
+        }
+
+        .feature-card {
+            background: #fefcf7;
+            border-radius: 1.2rem;
+            padding: 1.5rem;
+            border: 1px solid #e2dacf;
+            transition: transform 0.2s ease, box-shadow 0.2s;
+            box-shadow: 0 5px 12px rgba(0,0,0,0.02);
+        }
+
+        .feature-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 18px 28px -12px rgba(0, 0, 0, 0.12);
+            border-color: #c8bcab;
+        }
+
+        .feature-card h4 {
+            font-size: 1.35rem;
+            margin-bottom: 0.7rem;
+            color: #6f4f2e;
+        }
+
+        .stats {
+            background: #f4f6ef;
+            border-radius: 1.4rem;
+            padding: 1.8rem;
+            margin: 2rem 0;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 1rem;
+            text-align: center;
+        }
+
+        .stat-item {
+            flex: 1;
+            min-width: 120px;
+        }
+
+        .stat-number {
+            font-size: 2rem;
+            font-weight: 800;
+            color: #2f5438;
+        }
+
+        ul, ol {
+            margin: 1rem 0 1.5rem 1.8rem;
+        }
+
+        li {
+            margin-bottom: 0.6rem;
+            font-size: 1.02rem;
+        }
+
+        .insight-quote {
+            background: #f9f2e3;
+            padding: 1.3rem 1.8rem;
+            border-radius: 1.2rem;
+            font-style: normal;
+            border-left: 5px solid #c57f1e;
+            margin: 1.8rem 0;
+        }
+
+        footer {
+            background: #f8f9f2;
+            padding: 2rem;
+            text-align: center;
+            font-size: 0.9rem;
+            color: #5b6e55;
+            border-top: 1px solid #dfe2d4;
+        }
+
+        @media (max-width: 700px) {
+            .hero {
+                padding: 2rem 1.5rem;
+            }
+            .hero h1 {
+                font-size: 1.8rem;
+            }
+            .hero p {
+                max-width: 100%;
+            }
+            .content {
+                padding: 1.6rem;
+            }
+            h2 {
+                font-size: 1.6rem;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="hero">
+        <h1>Redhill Airshow: Grass Roots, Vintage Soul & Surrey’s Hidden Aviation Gem</h1>
+        <p>Where Tiger Moths meet the English countryside — a true garden party with aircraft, swap meets, and the roar of honest aviation.</p>
+    </div>
+    <div class="content">
+        <!-- Keyword hyperlink as requested -->
+        <div class="keyword-spotlight">
+            ✈️ <strong>Your complete guide to the event:</strong> Latest updates, flying programme, and ticket info at 
+            <a href="https://redhillairshow.co.uk/" target="_blank" rel="noopener noreferrer">Redhill Airshow</a> 
+            — the official source for the UK’s most intimate vintage fly-in.
+        </div>
+
+        <p>On a calm August morning, the English countryside near the North Downs produces a distinct sound: a low drone that threads through the tree line, growing louder until a de Havilland Tiger Moth emerges over the ridge in a flash of yellow fabric and lived‑in memories. That sound is the heartbeat of the <strong>Redhill Airshow</strong>, a seasonal tradition that takes place every summer at Redhill Aerodrome (ICAO: EGKR). By any headline metric, this is a minor affair. No Red Arrows. No supersonic Typhoons. No corporate hospitality tents at eleven in the morning. Yet it possesses something more difficult to manufacture: a true sense of place, authenticity, and the unpolished magic of grass‑roots aviation.</p>
+
+        <h2>Where History Meets the Grass Strip</h2>
+        <p>Tucked beneath the North Downs, 1.5 nautical miles southeast of Redhill town centre, the aerodrome retains a rural atmosphere rarely found in the commuter belt. The grass airfield immediately distinguishes it from the majority of British aviation events. The boundary fence doesn’t shout for attention; the café serves proper tea; and the worn tarmac has endured decades of English winters. Organised by Cubair Flight Training, the Redhill Airshow has evolved into what can best be described as a very British garden party with aircraft. Vintage types arrive from across the South East, parking on the grass next to regular training traffic during the delightfully informal morning fly‑in. The afternoon flying display is brief but thoughtfully curated: aerobatics, warbirds, and occasional military guests passing via Eastbourne or other local shows. No two years look exactly alike — and that's exactly its charm.</p>
+
+        <div class="feature-grid">
+            <div class="feature-card">
+                <h4>🛩️ Vintage Fly-In</h4>
+                <p>Pilots arrive from private strips all over the region. Tiger Moths, Piper Cubs, Chipmunks and rarities like the Robinson Redwing II line up on the grass — a living, breathing museum.</p>
+            </div>
+            <div class="feature-card">
+                <h4>🪭 Aerojumble Swap Meet</h4>
+                <p>Aviation boot fair heaven: instruments, propellers, old photos, leather helmets, and spare parts. Generations of enthusiasts hunt for treasures beneath the wing of a parked Auster.</p>
+            </div>
+            <div class="feature-card">
+                <h4>🏛️ East Surrey Wing Museum</h4>
+                <p>Local aviation history preserved in a small but passionate museum. Home to artefacts from the aerodrome’s wartime past and the famous Bristow Helicopters era.</p>
+            </div>
+        </div>
+
+        <h2>The Aircraft That Steal the Show</h2>
+        <p>There is no single star performer at Redhill. Instead, the crowdline gets to experience something rare: aircraft that are still flown, maintained, and loved by their owners, displayed at a distance that major events cannot match. The only surviving <strong>Robinson Redwing II</strong> — a British biplane from the early 1930s — is based here, and its appearance on the flight line is enough to make even seasoned enthusiasts pause. You will also see a fleet of de Havilland Tiger Moths, those delicate trainers that refuse to retire. Add a handful of Piper Cubs, an occasional de Havilland Chipmunk, and perhaps a visitor from the Battle of Britain Memorial Flight. The display is not about raw power; it’s about the texture of sound, the glint of sunlight on doped fabric, and pilots waving from open cockpits as they pass low overhead.</p>
+
+        <div class="insight-quote">
+            💬 “Redhill is a hidden gem on the airshow circuit — not polished, but genuine. You stand ten metres from the action, drink tea from a paper cup, and watch history taxi past. That intimacy is lost at the big venues.” — Flightline UK Review
+        </div>
+
+        <h2>Beyond the Flying: The Aerojumble Experience</h2>
+        <p>While the flying programme attracts the crowds, the aerojumble (aviation swap meet) holds its own devoted following. Spread across the hangar edges and the grass parking area, tables groan under the weight of vintage instruments, original logbooks, rusty propeller blades, canvas sections, leather flying helmets and oddments that defy categorisation. Bargaining is encouraged. Conversations start with “where did you find that?” and end with someone walking away clutching a rare instrument panel. The aerojumble feels like the beating heart of the event — a place where the material culture of flight is passed from one enthusiast to the next. It often runs alongside the main display or, in some years, as a standalone autumn gathering. Either way, do not miss it.</p>
+
+        <h2>Practical Visitor Guide: Make the Most of Your Day</h2>
+        <p>Redhill Aerodrome is located just off the A25, with good road links from the M25 (junction 8) and the A23. Parking is usually on the grass, well‑marked by stewards. Gates open mid‑morning, allowing time to wander the static park, visit the museum, and browse the aerojumble before the flying starts around lunchtime. The display typically runs for three to four hours — short enough to keep children engaged, long enough to feel complete.</p>
+        <ul>
+            <li><strong>Arrive early:</strong> The best spots along the crowdline fill quickly, especially near the centre where the display axis is closest.</li>
+            <li><strong>Bring chairs and sun protection:</strong> The aerodrome is exposed; a folding chair and a hat make all the difference on a sunny August day.</li>
+            <li><strong>Cash is king at the aerojumble:</strong> While the main entrance may take cards, the vintage stalls often prefer cash for small transactions.</li>
+            <li><strong>Listen for the PA announcements:</strong> The commentary is informal but informative — listen for last‑minute added flypasts or unusual arrivals.</li>
+            <li><strong>Visit the East Surrey Wing Museum:</strong> Housed in a former wartime building, it contains photographs, models, and artefacts from the aerodrome’s RAF days.</li>
+        </ul>
+
+        <div class="stats">
+            <div class="stat-item">
+                <div class="stat-number">1.5 NM</div>
+                <div>SE of Redhill Town</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">1930s</div>
+                <div>Robinson Redwing II</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">Aug (Sun)</div>
+                <div>Typical Show Date</div>
+            </div>
+        </div>
+
+        <h2>Why Redhill Matters in Today’s Airshow World</h2>
+        <p>In an era of rising insurance costs, noise restrictions, and the loss of several small airfields, Redhill Aerodrome stands as a survivor. The airshow is not funded by defence contracts or large corporate sponsors; it relies on the dedication of Cubair Flight Training, local volunteers, and the loyalty of the vintage aviation community. Every ticket, every burger bought from the charity stall, every aerojumble purchase helps keep the grass strip alive. For families, it offers an affordable day out where children can stand close enough to see a pilot’s goggles. For enthusiasts, it is a reminder that aviation need not be massive to be meaningful. The sound of a Tiger Moth on a summer afternoon, over a green field in Surrey, is its own reward.</p>
+
+        <h2>Weather, Cancellations & Contingency Plans</h2>
+        <p>Redhill’s grass runway is beautiful but weather‑dependent. Heavy rain can force cancellation or postponement — a reality of operating from an authentic vintage airfield. The organisers communicate updates via the official website and social media channels in the days leading up to the event. If August’s weather looks uncertain, keep an eye on the forecast. In some years, a September fly‑in and aerojumble replaces the main show, preserving the spirit even when the summer skies don’t cooperate. That resilience, the ability to adapt without losing character, is quintessentially Redhill.</p>
+
+        <div class="insight-quote">
+            🌿 <strong>Insider tip:</strong> The café by the clubhouse serves surprisingly good bacon rolls. Grab one, walk to the crowdline, and listen to the pre‑show briefings crackling over the radio. That’s the Redhill ritual.
+        </div>
+
+        <h2>Nearby Attractions & Making a Weekend of It</h2>
+        <p>Redhill is well‑placed for a weekend exploration of the Surrey Hills. Combine the airshow with a visit to Box Hill (famous for its viewpoint and zig‑zag road), Reigate’s historic Priory Park, or the market town of Dorking. For families, the nearby Gatwick Aviation Museum offers a deeper dive into British jet history. Accommodation ranges from country pubs with rooms (The Whyte Harte in Bletchingley) to chain hotels near the M25. Plan ahead: August is peak season, and the airshow attracts visitors from across the South East.</p>
+
+        <h2>How to Stay Updated – The Official Source</h2>
+        <p>Because the Redhill Airshow operates on an annual, volunteer‑driven schedule, dates and participating aircraft are confirmed relatively close to the event. The most reliable updates come directly from the aerodrome. To receive flying programme announcements, aerojumble stall bookings, and any last‑minute changes, subscribe to the official mailing list via the website. For this year’s confirmed dates, ticketing (where applicable), and a map of the site, always refer to the official channel.</p>
+
+        <!-- Second keyword link for natural reinforcement -->
+        <div class="keyword-spotlight" style="background: #eaf5e6;">
+            🎟️ <strong>Plan your visit to Surrey’s friendliest airshow:</strong> Full details, pilot registration, and aerojumble entry forms available at 
+            <a href="https://redhillairshow.co.uk/" target="_blank" rel="noopener noreferrer">Redhill Airshow</a> 
+            — experience the charm of grassroots aviation before it disappears.
+        </div>
+
+        <p>The Redhill Airshow does not try to compete with RIAT or the beachfront spectacles at Eastbourne and Torquay. It offers something rarer: a genuine connection between the public and the sky. No barriers, no VIP enclaves blocking the view, no endless queues for a burger. Just a grass strip, a clear morning, and the shape of vintage wings turning against the North Downs. That, in the end, is what aviation has always been at its most human — and it’s why August at Redhill Aerodrome deserves a place on every enthusiast’s calendar.</p>
+    </div>
+    <footer>
+        <p>© 2025 Independent Redhill Airshow Guide — Original content inspired by the character of EGKR. Always check <a href="https://redhillairshow.co.uk/" target="_blank" style="color:#6f4f2e;">official Redhill Airshow website</a> for current schedules.</p>
+        <p style="margin-top:0.5rem;">🛩️ Grass roots, real engines, timeless memories. Support your local airfield.</p>
+    </footer>
+</div>
+</body>
+</html>
